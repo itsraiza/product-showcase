@@ -8,7 +8,7 @@ export interface PokemonDetails {
     height: number;
     weight: number;
     sprites: {
-        othes: {
+        other: {
             "official-artwork": {
                 front_default: string;
             };
