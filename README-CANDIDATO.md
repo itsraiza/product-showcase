@@ -50,12 +50,24 @@ src/
 - components/: evita duplicação de UI.
 
 ### **Desafio técnico resolvido**
-A listagem inicial da API não entrega as imagens.  
-Usei o ID da URL e montei a URL da artwork oficial:
+Dificuldade:
+O endpoint /pokemon?limit=151 não retorna imagens, apenas nome e URL.
+
+Solução:
+Para cada item da lista, fiz uma segunda chamada à API usando:
 
 ```
-https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/{id}.png
+/api/pokemon/${name}
+
 ```
+
+A partir daí, peguei a imagem:
+
+```
+/api/pokemon/${name}
+
+```
+Essa abordagem garante que cada card tenha uma imagem, mantendo a UI consistente.
 
 ### **O que faltou no timebox**
 - Deploy (planejado para Vercel)
