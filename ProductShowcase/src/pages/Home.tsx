@@ -25,7 +25,7 @@ export default function Home() {
             <input
                 type="text"
                 placeholder="Buscar Pokémon"
-                className="w-ful p-3 mb-4 border rounded"
+                className="w-full p-3 mb-4 border rounded"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
             />
